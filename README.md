@@ -47,6 +47,12 @@ The SVG, Goldberg, golf, blueprint, habitat, pet runtime source, processed sprit
 
 No environment files, secrets, paid generation tools, node_modules, private logs, harnesses, test clipboard samples, OBS recordings or montage materials are included. Full montage notes are not redistributed.
 
-The structure and dark card styling follow [Fable 5.2 solo](https://github.com/KostiKoNeuro/fable-5-2-solo), [Hy4 solo](https://github.com/KostiKoNeuro/hy4-solo), and [Kimi K3.1 Pro](https://github.com/KostiKoNeuro/kimi-k31-pro-5-tests). Those repositories declare no root license in the inspected metadata. No new blanket license is assigned here. Dependency notices and precise source references are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The structure and dark card styling follow [Fable 5.2 solo](https://github.com/KostiKoNeuro/fable-5-2-solo), [Hy4 solo](https://github.com/KostiKoNeuro/hy4-solo), and [Kimi K3.1 Pro](https://github.com/KostiKoNeuro/kimi-k31-pro-5-tests). Those repositories declare no root license in the inspected metadata. Dependency notices and precise source references are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Prepared for the «Ботанутый Костя» channel. [GitHub](https://github.com/KostiKoNeuro), [Telegram](https://t.me/kostik_neuro). No video URL was supplied, so no placeholder or unrelated video link is included. This folder is prepared locally and has not been published.
+
+## License · Лицензия
+
+© 2026 Ботанутый Костя. All rights reserved. Play and read the code freely; copying, re-uploading the games to other sites (Yandex Games, Poki, CrazyGames, itch.io…) or selling them needs written permission. Details and third-party licenses: [LICENSE](LICENSE). Original: https://rating.kostya.app
+
+Играть и смотреть код можно; копировать, перезаливать игры на другие площадки и продавать — только с письменного разрешения. Подробно: [LICENSE](LICENSE).
